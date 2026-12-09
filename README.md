@@ -12,8 +12,9 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! 👋  
-Me chamo **Geyson Silva**, tenho **22 anos** sou formado em **Análise e Desenvolvimento de Sistemas**.  
+Olá, 
+Me chamo **Geyson Silva**, tenho **23 anos** sou formado em **Análise e Desenvolvimento de Sistemas**, e atualmente pós graduando em **Engenharia de Software**.
+
 Sou apaixonado por tecnologia desde cedo e estou sempre em busca de evolução através de **projetos pessoais**, **estudos contínuos** e **aprendizado com a comunidade**.
 
 🚀 Focado em crescimento profissional e em criar soluções eficientes e bem estruturadas.
@@ -23,42 +24,39 @@ Sou apaixonado por tecnologia desde cedo e estou sempre em busca de evolução a
 ## 🧑‍💻 Tecnologias & Ferramentas
 
 <div align="center"><br>
-  <img alt="HTML5" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS3" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img alt="JavaScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img alt="Node.js" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-  <img alt="React" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img alt="Java" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+  <img alt="JavaScript" title="JavaScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+  <img alt="TypeScript" title="TypeScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
+  <img alt="Node.js" title="Node.js" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
+  <img alt="NestJS" title="NestJS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" />
+  <img alt="React" title="React" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+  <img alt="PostgreSQL" title="PostgreSQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+  <img alt="MySQL" title="MySQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
+  <img alt="Docker" title="Docker" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+  <img alt="Azure" title="Azure" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
 </div>
-
----
-
-## 🚀 Projetos em Destaque
-
-### 🔹 Cardápio Digital de Hamburgueria
-Aplicação front-end que simula um cardápio digital interativo para hamburgueria.
-Conta com listagem de produtos, carrinho de compras e layout responsivo.
-**Tecnologias:** HTML • TailwindCSS • JavaScript 
-🔗 [Repositório](https://github.com/devGeyson/Cardapio) 
-
----
-
-### 🔹 Weather app
-Aplicação front-end para consulta de previsão do tempo em tempo real.
-Consome API de clima para exibir temperatura, condições climáticas e localização de forma responsiva.
-**Tecnologias:** HTML • CSS • JavaScript 
-🔗 [Repositório](https://github.com/devGeyson/weatherforecast) 
 
 ---
 
 ## 🎯 Objetivos Atuais
 
-- 🚀 Evoluir como **Desenvolvedor Full Stack**
-- ⚡ Aprofundar conhecimentos em **Node.js e React**
-- 🧠 Aprimorar lógica e boas práticas de código
-- 🌍 Contribuir com projetos **Open Source**
+- Evoluir como **Desenvolvedor Full Stack**
+- Aprofundar conhecimentos e boas práticas no que tange arquitetura de software
+- Continuar evoluindo e me aprimorando no uso das LLMs, orquestrações de agentes e outras tecnologias que impulsionem minha produtividade
+- Aprimorar conhecimentos em DevOps e manter boas práticas de segurança de código
 
 ---
+
+## 📊 Atividade
+ 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devGeyson/devGeyson/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devGeyson/devGeyson/output/github-snake.svg" />
+    <img alt="Gráfico de contribuições de Geyson Silva" src="https://raw.githubusercontent.com/devGeyson/devGeyson/output/github-snake.svg" />
+  </picture>
+</div>
+ 
+<br>
 
 ## 📫 Contato
 
@@ -73,4 +71,3 @@ Consome API de clima para exibir temperatura, condições climáticas e localiza
 
 ---
 
-⭐️ **Se gostou de algum projeto, deixe uma estrela — isso ajuda muito!**
